@@ -1,0 +1,6 @@
+{
+  "name": "tacp.attachment.compensator.name",
+  "display": "tacp:muzzle_brake_compensator_display",
+  "data": "tacp:muzzle_brake_compensator_data",
+  "type": "muzzle"
+}

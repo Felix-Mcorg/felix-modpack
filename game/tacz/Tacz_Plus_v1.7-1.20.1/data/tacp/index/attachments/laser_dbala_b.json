@@ -1,0 +1,8 @@
+{
+  "hidden": false,
+  "name": "tacz.attachment.laser_dbala_b.name",
+  "display": "tacp:laser_dbala_b_display",
+  "data": "tacp:laser_dbala_data",
+  "type": "laser",
+  "sort": 100
+}

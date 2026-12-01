@@ -1,0 +1,25 @@
+{  
+  "weight": 0.5,
+  "ads": {
+    "addend": 0.055
+ },
+  "effective_range": {
+    "multiplier": 1.5
+ },
+  "speed": {
+    "multiplier": 1.85
+ },
+  "inaccuracy": {
+    "multiplier": 1.3
+ },
+  "damage":{
+    "multiplier": 1.35
+ },
+  "head_shot_multiplier":{
+      "multiplier": 1.5
+ },
+  "silence": {
+  "distance_addend": -40,
+  "use_silence_sound": true
+  }
+}

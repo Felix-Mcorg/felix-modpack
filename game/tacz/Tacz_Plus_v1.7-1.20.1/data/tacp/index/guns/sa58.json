@@ -1,0 +1,9 @@
+{
+    "name": "tacz.gun.sa58.name",
+    "display": "tacp:sa58_display",
+    "data": "tacp:sa58_data",
+    "tooltip": "tacz.gun.sa58.desc",
+    "type": "rifle",
+    "item_type": "modern_kinetic",
+    "sort": 2
+}

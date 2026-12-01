@@ -1,0 +1,7 @@
+{
+  "name": "tacz.gun.1911_tac.name",
+  "display": "tacp:1911_tac_display",
+  "data": "tacp:1911_tac_data",
+  "tooltip": "tacz.gun.1911_tac.desc",
+  "type": "pistol"
+}

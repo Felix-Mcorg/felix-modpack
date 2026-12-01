@@ -1,0 +1,18 @@
+{
+  "slot": "tacp:attachment/slot/laser_dbala_slot",
+  "model": "tacp:attachment/laser_dbala_geo",
+  "texture": "tacp:attachment/uv/laser_dbala",
+   "lod": {
+          "model": "tacp:attachment/lod/",
+          "texture": "tacp:attachment/lod/"
+  },
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  },
+  "laser": {
+    "default_color": "0xff0000",
+    "can_edit": true,
+    "length": 75
+  }
+}

@@ -1,0 +1,18 @@
+FICHIERS TOUJOURS SYNCHRONISÉS
+
+Ce dossier reproduit l'intérieur du dossier du jeu des joueurs :
+  game/mods/             mods
+  game/config/           réglages des mods
+  game/defaultconfigs/   réglages par défaut des nouveaux mondes
+  game/kubejs/           scripts KubeJS (startup, server, client, assets, data)
+  game/shaderpacks/      shaders
+  game/resourcepacks/    packs de ressources
+  game/scripts/          scripts CraftTweaker
+  game/tacz/             add-ons (packs d'armes) du mod TaCZ
+
+Tout ce qui est ici est copié chez les joueurs au même endroit, remis à jour s'il change
+(restauré si le joueur le modifie) et supprimé s'il est retiré d'ici.
+Seuls les fichiers modifiés sont retéléchargés.
+Un nouveau dossier (par ex. celui d'un add-on) est repris automatiquement par le script d'import ;
+il suffit de le créer ici ou dans ton jeu local.
+Ce fichier n'est pas envoyé aux joueurs.

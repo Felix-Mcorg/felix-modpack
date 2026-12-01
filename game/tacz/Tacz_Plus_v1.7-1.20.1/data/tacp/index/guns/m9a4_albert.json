@@ -1,0 +1,8 @@
+{
+  "name": "tacz.gun.m9a4_albert.name",
+  "display": "tacp:m9a4_albert_display",
+  "data": "tacz:m9a4_data",
+  "tooltip": "tacz.gun.m9a4_albert.desc",
+  "type": "pistol",
+  "sort": 14
+}

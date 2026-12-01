@@ -1,0 +1,7 @@
+{
+  "name": "tacz.attachment.sight_exp3_tan.name",
+  "display": "tacp:sight_exp3_tan_display",
+  "data": "tacz:sight_exp3_data",
+  "type": "scope",
+  "sort": 10
+}

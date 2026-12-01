@@ -1,0 +1,9 @@
+{
+  "name": "tacz.gun.m17.name",
+  "display": "tacp:m17_display",
+  "data": "tacp:m17_data",
+  "type": "pistol",
+  "tooltip": "tacz.gun.m17.desc",
+  "sort": 2,
+  "item_type": "modern_kinetic"
+}

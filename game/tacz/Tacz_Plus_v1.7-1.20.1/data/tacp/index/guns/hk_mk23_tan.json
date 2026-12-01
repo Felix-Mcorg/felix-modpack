@@ -1,0 +1,8 @@
+{
+  "name": "tacp.gun.hk_mk23_tan.name",
+  "display": "tacp:hk_mk23_tan_display",
+  "data": "tacz:hk_mk23_data",
+  "tooltip": "tacp.gun.hk_mk23_tan.desc",
+  "type": "pistol",
+  "sort": 12
+}

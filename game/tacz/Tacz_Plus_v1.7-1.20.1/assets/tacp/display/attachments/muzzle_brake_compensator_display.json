@@ -1,0 +1,9 @@
+{
+  "slot": "tacp:attachment/slot/compensator_slot",
+  "model": "tacp:attachment/compensator_geo",
+  "texture": "tacp:attachment/uv/compensator",
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_a",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

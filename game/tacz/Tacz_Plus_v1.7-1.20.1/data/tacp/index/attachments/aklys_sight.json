@@ -1,0 +1,8 @@
+{
+  "hidden": true,
+  "name": "tacz.attachment.aklys_sight.name",
+  "display": "tacp:aklys_sight_display",
+  "data": "tacz:sight_deltapoint_rifle_data",
+  "type": "scope",
+  "sort": 1
+}

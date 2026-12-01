@@ -1,0 +1,9 @@
+{
+  "slot": "tacp:attachment/slot/m9a4_silencer_slot",
+  "model": "tacp:attachment/m9a4_silencer_geo",
+  "texture": "tacp:attachment/uv/m9a4_silencer",
+  "sounds": {
+    "install": "tacz:attachments/muzzle_general",
+    "uninstall": "tacz:attachments/muzzle_general"
+  }
+}

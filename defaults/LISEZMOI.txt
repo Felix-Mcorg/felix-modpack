@@ -1,0 +1,8 @@
+FICHIERS PAR DÉFAUT (copiés une seule fois)
+
+Copiés chez le joueur seulement si le fichier n'existe pas encore ; ensuite il les modifie librement
+et ils ne sont jamais écrasés.
+Exemples :
+  defaults/options.txt   options du jeu par défaut (langue, distance d'affichage, sons...)
+  defaults/servers.dat   liste de serveurs préremplie
+Ce fichier n'est pas envoyé aux joueurs.

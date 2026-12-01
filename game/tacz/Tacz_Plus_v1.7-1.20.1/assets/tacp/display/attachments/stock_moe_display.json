@@ -1,0 +1,10 @@
+{
+  "slot": "tacp:attachment/slot/stock_moe",
+  "model": "tacp:attachment/stock_moe_fix_geo",
+  "texture": "tacp:attachment/uv/stock_moe",
+  "adapter": "ar_stock_adapter",
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_a",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

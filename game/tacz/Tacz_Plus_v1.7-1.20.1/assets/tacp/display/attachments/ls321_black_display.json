@@ -1,0 +1,18 @@
+{
+  "slot": "tacp:attachment/slot/ls321_black_slot",
+  "model": "tacp:attachment/ls321_geo",
+  "texture": "tacp:attachment/uv/ls321_black",
+   "lod": {
+          "model": "tacp:attachment/lod/ls321",
+          "texture": "tacp:attachment/lod/ls321"
+  },
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  },
+  "laser": {
+    "default_color": "0xff0000",
+    "can_edit": true,
+    "length": 75
+  }
+}

@@ -1,0 +1,1 @@
+Scripts KubeJS côté serveur (recettes, événements...). Ce fichier n'est pas envoyé aux joueurs.

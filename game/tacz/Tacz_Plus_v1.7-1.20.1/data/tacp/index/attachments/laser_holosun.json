@@ -1,0 +1,7 @@
+{
+  "name": "tacz.attachment.laser_holosun.name",
+  "display": "tacp:laser_holosun_display",
+  "data": "tacp:laser_holosun_data",
+  "type": "laser",
+  "sort": 100
+}

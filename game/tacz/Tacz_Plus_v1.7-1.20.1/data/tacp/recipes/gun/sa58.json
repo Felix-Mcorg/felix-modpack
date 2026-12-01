@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 85
+    },
+    {
+      "item": {
+        "tag": "forge:gems/lapis"
+      },
+      "count": 25
+    },
+    {
+      "item": {
+        "tag": "forge:ingots/gold"
+      },
+      "count": 10
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "tacp:sa58",
+    "attachments": {
+      "stock": "tacz:stock_moe"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

@@ -1,0 +1,9 @@
+{
+    "name": "tacz.gun.ak47_e.name",
+    "display": "tacp:ak47_e_display",
+    "data": "tacp:ak47_e_data",
+    "tooltip": "tacz.gun.ak47_e.desc",
+    "type": "rifle",
+    "item_type": "modern_kinetic",
+    "sort": 1
+}

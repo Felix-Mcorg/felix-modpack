@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 16
+    },
+    {
+      "item": {
+        "tag": "forge:leather"
+      },
+      "count": 5
+    },
+    {
+      "item": {
+        "item": "minecraft:brown_dye"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "minecraft:white_dye"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "tacp:stock_hk_slim_line_tan"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

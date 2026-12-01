@@ -1,0 +1,1 @@
+Réglages par défaut appliqués aux nouveaux mondes (Forge). Ce fichier n'est pas envoyé aux joueurs.

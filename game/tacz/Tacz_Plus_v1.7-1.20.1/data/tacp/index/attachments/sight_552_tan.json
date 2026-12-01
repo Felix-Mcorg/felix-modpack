@@ -1,0 +1,8 @@
+{
+  "hidden": false,
+  "name": "tacz.attachment.sight_552_tan.name",
+  "display": "tacp:sight_552_tan_display",
+  "data": "tacz:sight_552_data",
+  "type": "scope",
+  "sort": 10
+}

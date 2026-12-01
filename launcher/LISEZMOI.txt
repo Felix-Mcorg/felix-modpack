@@ -1,0 +1,9 @@
+FICHIERS DU LAUNCHER (pas du jeu)
+Logo, fond d'écran, couleurs et actualités du Felix Launcher, mis à jour sans republier le launcher.
+Prévu (le launcher les lira à l'étape interface) :
+  logo.png         logo affiché dans le launcher
+  background.png   fond d'écran
+  theme.json       couleurs
+  news.json        actualités du serveur
+Ces fichiers ne vont PAS dans le dossier du jeu : le launcher les garde dans son propre dossier.
+Ce fichier LISEZMOI.txt n'est pas envoyé aux joueurs.

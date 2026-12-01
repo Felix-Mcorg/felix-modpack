@@ -1,0 +1,8 @@
+{
+  "name": "tacz.gun.timeless50_tac.name",
+  "display": "tacp:timeless50_tac_display",
+  "data": "tacz:timeless50_data",
+  "tooltip": "tacz.gun.timeless50_tac.desc",
+  "type": "pistol",
+  "sort": 8
+}

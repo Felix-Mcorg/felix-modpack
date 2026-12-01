@@ -1,0 +1,15 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 38
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "tacp:type_81_viper"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

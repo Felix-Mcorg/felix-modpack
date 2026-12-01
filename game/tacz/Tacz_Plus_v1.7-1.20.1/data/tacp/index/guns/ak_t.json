@@ -1,0 +1,9 @@
+{
+    "name": "tacp.gun.ak_t.name",
+    "display": "tacp:ak_t_display",
+    "data": "tacp:ak_t_data",
+    "tooltip": "tacp.gun.ak_t.desc",
+    "type": "rifle",
+    "item_type": "modern_kinetic",
+    "sort": 1
+}

@@ -1,0 +1,7 @@
+{
+  "name": "tacz.gun.emg_p90.name",
+  "display": "tacp:emg_p90_display",
+  "data": "tacp:emg_p90_data",
+  "tooltip": "tacz.gun.emg_p90.desc",
+  "type": "smg"
+}

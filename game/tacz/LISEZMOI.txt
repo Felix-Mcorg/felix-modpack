@@ -1,0 +1,1 @@
+Add-ons (packs d'armes) du mod TaCZ : dépose ici les fichiers .zip des add-ons. Ils arrivent chez les joueurs dans le dossier tacz/ à la racine du jeu. Ce fichier LISEZMOI.txt n'est pas envoyé aux joueurs.

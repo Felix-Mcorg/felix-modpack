@@ -1,0 +1,18 @@
+{
+  "slot": "tacp:attachment/slot/laser_holosun_slot",
+  "model": "tacp:attachment/laser_holosun_geo",
+  "texture": "tacp:attachment/uv/laser_holosun",
+   "lod": {
+          "model": "tacp:attachment/lod/laser_holosun",
+          "texture": "tacp:attachment/lod/laser_holosun"
+  },
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  },
+  "laser": {
+    "default_color": "0x00ff00",
+    "can_edit": false,
+    "length": 75
+  }
+}

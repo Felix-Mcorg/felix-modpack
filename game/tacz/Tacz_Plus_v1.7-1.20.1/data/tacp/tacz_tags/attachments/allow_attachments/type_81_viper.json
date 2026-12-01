@@ -1,0 +1,19 @@
+[
+  "#tacz:scope",
+  "#tacz:scope_sight",
+  "#tacz:muzzle",
+  "#tacz:extended_mag",
+  "#tacz:ammo_mod_no_he",
+  "#tacz:stock",
+  "#tacz:ar_laser",
+  "#tacz:pistol_laser",
+  "#tacz:okp_scope",
+  "#tacz:grip",
+  "#tacz:adapter/pistol_riser",
+  "#tacz:adapter/rail_mid",
+
+  "#tacp:stock",
+  "#tacp:scope_sight",
+  "#tacp:ar_laser",
+  "#tacp:scope"
+]

@@ -1,0 +1,9 @@
+{
+    "name": "tacz.gun.870.name",
+    "display": "tacp:870_display",
+    "data": "tacp:870magpul_data",
+    "tooltip": "tacz.gun.870.desc",
+    "type": "shotgun",
+    "item_type": "modern_kinetic",
+    "sort": 8
+}

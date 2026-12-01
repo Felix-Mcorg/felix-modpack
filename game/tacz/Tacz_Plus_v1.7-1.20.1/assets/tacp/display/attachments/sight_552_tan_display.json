@@ -1,0 +1,19 @@
+{
+  "slot": "tacp:attachment/slot/sight_552_tan_slot",
+  "model": "tacp:attachment/sight_552_tan_geo",
+  "texture": "tacp:attachment/uv/sight_552_tan",
+  "lod": {
+    "model": "tacp:attachment/lod/sight_552_tan",
+    "texture": "tacp:attachment/lod/sight_552_tan"
+  },
+  "zoom": [
+    2
+  ],
+  "scope": false,
+  "sight": true,
+  "fov": 35.0,
+  "sounds": {
+    "install": "tacz:attachments/scope_general_c",
+    "uninstall": "tacz:attachments/scope_general_c"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "allow_ammo_unload": true,
+  "ammo": "tacp:127x55",
+  "ammo_amount": 5,
+  "extended_mag_ammo_amount": [
+    5,
+    5,
+    5
+  ],
+  "rpm": 110,
+  "bullet": {
+    "life": 1.85,
+    "bullet_amount": 1,
+    "damage": 46,
+    "tracer_count_interval": 0,
+    "extra_damage": {
+      "armor_ignore": 0.65,
+      "head_shot_multiplier": 2.75,
+      "damage_adjust": [
+        {"distance": 40, "damage": 46},
+        {"distance": 70, "damage": 40},
+        {"distance": 110, "damage": 32},
+        {"distance": "infinite", "damage": 22}
+      ]
+    },
+    "speed": 190,
+    "gravity": 0.15,
+    "knockback": 0.15,
+    "friction": 0.03,
+    "ignite": false,
+    "pierce": 1,
+    "explosion": {
+      "explode": false,
+      "damage": 30,
+      "radius": 0.75,
+      "knockback": true,
+      "delay": 1
+    }
+  },
+  "bolt": "open_bolt",
+  "reload": {
+    "type": "magazine",
+    "feed": {
+      "empty": 4.2,
+      "tactical": 3.5
+    },
+    "cooldown": {
+      "empty": 4.3,
+      "tactical": 3.8
+    }
+  },
+  "charging": {
+    "semi": {
+      "type": "auto",
+      "increase_per_tick": 0.1,
+      "decrease_per_tick": 0.1,
+      "decrease_on_fire": 0.5,
+      "max_charge": 0.5,
+      "fire_threshold": 0.5,
+      "charge_during_cooldown": false
+    }
+  },
+  "draw_time": 0.65,
+  "put_away_time": 0.45,
+  "aim_time": 0.25,
+  "sprint_time": 0.2,
+  "weight": 2.5,
+  "movement_speed": {
+    "base": -0.05,
+    "aim": -0.4,
+    "reload": -0.2
+  },
+  "crawl_recoil_multiplier": 0.85,
+  "fire_mode": [
+    "semi"
+  ],
+  "allow_attachment_types": [
+    "scope",
+    "laser",
+    "extended_mag",
+    "muzzle"
+  ],
+  "recoil": {
+    "pitch": [
+      {"time": 0, "value": [3.5, 3.5]},
+      {"time": 0.05, "value": [12.0, 14.0]},
+      {"time": 0.15, "value": [10.0, 11.0]},
+      {"time": 0.4, "value": [6.0, 7.0]},
+      {"time": 0.7, "value": [2.0, 2.0]},
+      {"time": 1.0, "value": [0, 0]}
+    ],
+    "yaw": [
+      {"time": 0, "value": [-5.0, 5.0]},
+      {"time": 0.1, "value": [-4.0, 4.0]},
+      {"time": 0.3, "value": [0, 0]}
+    ]
+  },
+  "inaccuracy": {
+    "stand": 4.5,
+    "move": 8.0,
+    "sneak": 3.0,
+    "lie": 2.0,
+    "aim": 0.25
+  }
+}

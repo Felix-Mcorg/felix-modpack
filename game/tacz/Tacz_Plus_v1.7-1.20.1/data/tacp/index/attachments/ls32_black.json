@@ -1,0 +1,9 @@
+{
+  "hidden": false,
+  "name": "tacz.attachment.ls321_black.name",
+  "display": "tacp:ls321_black_display",
+  "data": "tacp:ls321_data",
+  "tooltip": "tacz.attachment.ls321_black.desc",
+  "type": "laser",
+  "sort": 100
+}

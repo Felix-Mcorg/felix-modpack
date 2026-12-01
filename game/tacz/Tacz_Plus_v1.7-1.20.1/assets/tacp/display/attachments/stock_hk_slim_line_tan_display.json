@@ -1,0 +1,10 @@
+{
+  "slot": "tacp:attachment/slot/stock_hk_slim_line_tan_slot",
+  "model": "tacp:attachment/stock_hk_slim_line_tan_geo",
+  "texture": "tacp:attachment/uv/stock_hk_slim_line_tan",
+  "adapter": "ar_stock_adapter",
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_a",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

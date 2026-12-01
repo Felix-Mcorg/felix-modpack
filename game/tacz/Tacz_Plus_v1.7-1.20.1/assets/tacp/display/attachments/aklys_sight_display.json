@@ -1,0 +1,20 @@
+{
+  "slot": "tacp:attachment/slot/wtf_are_u_doing_here",
+  "model": "tacp:attachment/aklys_sight_geo",
+  "texture": "tacp:attachment/uv/aklys_sight",
+  "lod": {
+    "model": "tacp:attachment/lod/",
+    "texture": "tacp:attachment/lod/"
+  },
+  "zoom": [
+    1.5
+  ],
+  "show_mount": false,
+  "scope": false,
+  "sight": true,
+  "fov": 40.0,
+  "sounds": {
+    "install": "tacz:attachments/scope_general_c",
+    "uninstall": "tacz:attachments/scope_general_c"
+  }
+}

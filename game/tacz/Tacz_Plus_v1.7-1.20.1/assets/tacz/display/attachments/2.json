@@ -1,0 +1,19 @@
+{
+  "slot": "tacp:attachment/slot/sight_exp3_slot",
+  "model": "tacp:attachment/sight_exp3_new_geo",
+  "texture": "tacp:attachment/uv/sight_exp3_new",
+  "lod": {
+    "model": "tacp:attachment/lod/sight_exp3",
+    "texture": "tacp:attachment/lod/sight_exp3"
+  },
+  "zoom": [
+    2
+  ],
+  "scope": false,
+  "sight": true,
+  "fov": 35.0,
+  "sounds": {
+    "install": "tacz:attachments/scope_general_c",
+    "uninstall": "tacz:attachments/scope_general_c"
+  }
+}

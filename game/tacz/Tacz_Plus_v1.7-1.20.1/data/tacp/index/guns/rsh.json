@@ -1,0 +1,9 @@
+{
+  "name": "tacz.gun.rsh.name",
+  "display": "tacp:rsh_display",
+  "data": "tacp:rsh_data",
+  "type": "pistol",
+  "tooltip": "tacz.gun.rsh.desc",
+  "sort": 2,
+  "item_type": "modern_kinetic"
+}

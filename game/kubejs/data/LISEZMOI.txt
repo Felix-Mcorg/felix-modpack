@@ -1,0 +1,1 @@
+Données KubeJS (datapacks, tags, loot tables...). Ce fichier n'est pas envoyé aux joueurs.

@@ -1,0 +1,8 @@
+{
+  "name": "tacz.gun.scar_sc.name",
+  "display": "tacp:scar_sc_display",
+  "data": "tacp:scar_sc_data",
+  "type": "rifle",
+  "tooltip": "tacz.gun.scar_sc.desc",
+  "sort": 2
+}

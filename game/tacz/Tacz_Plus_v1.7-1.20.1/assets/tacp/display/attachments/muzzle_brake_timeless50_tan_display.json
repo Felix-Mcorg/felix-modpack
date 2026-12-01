@@ -1,0 +1,9 @@
+{
+  "slot": "tacp:attachment/slot/muzzle_brake_timeless50_tan_slot",
+  "model": "tacz:attachment/muzzle_brake_timeless50_geo",
+  "texture": "tacp:attachment/uv/muzzle_brake_timeless50_tan",
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_a",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

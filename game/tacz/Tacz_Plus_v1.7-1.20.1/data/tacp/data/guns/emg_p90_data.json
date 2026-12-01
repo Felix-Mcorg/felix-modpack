@@ -1,0 +1,120 @@
+{
+  "allow_ammo_unload": true,
+  "ammo": "tacz:57x28",
+  "rpm": 810,
+  "bullet": {
+    "life": 0.8,
+    "bullet_amount": 1,
+    "damage": 5.5,
+    "tracer_count_interval": 0,
+    "extra_damage": {
+      "armor_ignore": 0.7,
+      "head_shot_multiplier": 1.25,
+      "damage_adjust": [
+        {"distance": 18, "damage": 5.5}, 
+        {"distance": 42, "damage": 4.5},
+        {"distance": 55, "damage": 4},
+        {"distance": "infinite", "damage": 3}
+      ]
+    },
+    "speed": 340,
+    "gravity": 0.15,
+    "knockback": 0,
+    "friction": 0.02,
+    "ignite": false,
+    "pierce": 1
+  },
+  "ammo_amount": 50,
+  "extended_mag_ammo_amount": [
+    35,
+    45,
+    50
+  ],
+  "bolt": "closed_bolt",
+  "reload": {
+    "type": "magazine",
+    "feed": {
+      "empty": 2.45,
+      "tactical": 2.01
+    },
+    "cooldown": {
+      "empty": 3.04,
+      "tactical": 2.71
+    }
+  },
+  "draw_time": 0.8,
+  "put_away_time": 0.4,
+  "sprint_time": 0.15,
+  "aim_time": 0.14,
+  "weight": 2.8,
+  "movement_speed": {
+    "base": 0.0,
+    "aim": -0.25,
+    "reload": 0
+  },
+  "crawl_recoil_multiplier": 0.5,
+  "fire_mode": [
+    "auto",
+    "burst"
+  ],
+  "burst_data": {
+    "continuous_shoot": true,
+    "count": 5,
+    "bpm": 1200,
+    "min_interval": 0.6
+  },
+  "fire_mode_adjust": {
+    "burst": {
+      "damage": 0.5,
+      "speed": 0,
+      "knockback": 0,
+      "armor_ignore": 0,
+      "head_shot_multiplier": -0.25,
+      "aim_inaccuracy": 0.08,
+      "other_inaccuracy": -2.1
+    }
+  },
+  "allow_attachment_types": [
+    "scope",
+    "muzzle",
+    "laser"
+  ],
+  "recoil": {
+    "pitch": [
+      {"time": 0, "value": [0.55, 0.55]},
+      {"time": 0.11, "value": [0.5, 0.5]},
+      {"time": 0.21, "value": [0.42, 0.42]},
+      {"time": 0.36, "value": [-0.1, -0.1]},
+      {"time": 0.55, "value": [0, 0]}
+    ],
+    "yaw": [
+      {"time": 0, "value": [-0.2, 0.2]},
+      {"time": 0.12, "value": [-0.08, 0.08]},
+      {"time": 0.25, "value": [0, 0]},
+      {"time": 0.45, "value": [0, 0]}
+    ]
+  },
+  "inaccuracy": {
+    "stand": 3.0,
+    "move": 3.6,
+    "sneak": 1.5,
+    "lie": 0.9,
+    "aim": 0.12
+  },
+  "melee": {
+    "distance": 1.2,
+    "cooldown": 0.6,
+    "default": {
+      "animation_type": "melee_stock",
+      "distance": 1,
+      "range_angle": 40,
+      "cooldown": 0.2,
+      "damage": 1.5,
+      "knockback": 0.5,
+      "prep": 0.1
+    }
+  },
+  "builtin_attachments": {
+    "scope": "tacz:sight_p90"
+  }
+}
